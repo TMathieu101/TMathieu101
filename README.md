@@ -14,17 +14,18 @@
 
 ## 📍 Compétences techniques ***EN COURS D'APPRENTISSAGE*** : 
 <p align="center">
+   <img src="https://img.icons8.com/color/48/000000/c-programming.png"/>
    <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/>
-   <img src="https://img.icons8.com/color/48/000000/nodejs.png"/>
+   <img src="https://www.php.net/images/logos/new-php-logo.png" width="50" height="40"/>
    <!-- <img src="https://img.icons8.com/color/48/000000/typescript.png"/> -->
-   <!-- <img src="https://img.icons8.com/color/48/000000/firebase.png"/> -->
-   <img src="https://img.icons8.com/color/48/000000/php.png"/>
    <img src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
    <img src="https://img.icons8.com/color/48/000000/postgreesql.png"/>
-   <!-- <img src="https://img.icons8.com/?size=48&id=74402&format=png&color=000000"/> -->
+   <img src="https://img.icons8.com/color/48/000000/oracle-logo.png"/>
+   <!-- <img src="https://img.icons8.com/color/48/000000/firebase.png"/> -->
    <img src="https://img.icons8.com/color/48/000000/bash.png"/>
-   <img src="https://img.icons8.com/color/48/000000/docker.png"/> 
-   <!-- <img src="https://img.icons8.com/?size=48&id=24895&format=png&color=000000"/> -->
+   <img src="https://img.icons8.com/color/48/000000/docker.png"/>
+   <img src="https://img.icons8.com/color/48/000000/nodejs.png"/>
+   <img src="https://raw.githubusercontent.com/laravel/art/master/laravel-logo.png" width="40" height="42"/>
 </p>
 
 <!-- Stats -->
